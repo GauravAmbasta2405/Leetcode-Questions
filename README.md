@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0136-single-number](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0300-longest-increasing-subsequence) |
@@ -89,6 +90,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0015-3sum](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0016-3sum-closest) |
+| [0169-majority-element](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
@@ -97,6 +99,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0076-minimum-window-substring](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0904-fruit-into-baskets) |
@@ -115,6 +118,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0191-number-of-1-bits) |
 | [0918-maximum-sum-circular-subarray](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0918-maximum-sum-circular-subarray) |
@@ -157,4 +161,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0076-minimum-window-substring](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0424-longest-repeating-character-replacement) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
