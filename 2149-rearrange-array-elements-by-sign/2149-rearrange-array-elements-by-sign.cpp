@@ -3,11 +3,10 @@ public:
     vector<int> rearrangeArray(vector<int>& nums) {
 
         int n = nums.size();
-
-        vector<int> ans(n , 0);
-
         int pos = 0;
         int neg = 1;
+
+        vector<int> ans(n);
 
         for(int i = 0; i < n; i++)
         {
@@ -18,13 +17,15 @@ public:
             }
 
             else{
-
                 ans[neg] = nums[i];
                 neg+=2;
             }
+
+
         }
 
-        return ans;
+
+         return ans;
         
     }
 };
