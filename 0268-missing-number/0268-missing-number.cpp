@@ -4,26 +4,16 @@ public:
 
         int n = nums.size();
 
-        for(int i = 0; i <= n; i++)
+        int xorr1 = 0;
+        int xorr2 = 0;
+
+        for(int i = 0; i < n; i++)
         {
-            int flag = true;
-
-            for(int j = 0; j < n; j++)
-            {
-                if(nums[j] == i)
-                {
-                    flag = false;
-                    break;
-                }
-            }
-
-            if(flag)
-            {
-                return i;
-            }
+            xorr1 = xorr1 ^ nums[i];
+            xorr2 = xorr2 ^ (i + 1);
         }
 
-        return -1;
+        return xorr1 ^ xorr2;
         
     }
 };
