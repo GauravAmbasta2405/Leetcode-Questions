@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0015-3sum](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0016-3sum-closest) |
+| [0031-next-permutation](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0053-maximum-subarray) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
@@ -83,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0015-3sum](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0016-3sum-closest) |
+| [0031-next-permutation](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0031-next-permutation) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0141-linked-list-cycle) |
