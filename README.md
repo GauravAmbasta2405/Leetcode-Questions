@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0031-next-permutation) |
+| [0048-rotate-image](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0053-maximum-subarray) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
@@ -69,6 +70,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0062-unique-paths) |
 | [0231-power-of-two](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0268-missing-number) |
@@ -184,4 +186,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
