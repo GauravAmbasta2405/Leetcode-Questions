@@ -4,7 +4,7 @@ public:
 
         int n = nums.size();
 
-        int ind;
+        int ind = -1;
 
         for(int i = 0; i < n; i++)
         {
@@ -15,6 +15,16 @@ public:
             }
         }
 
+
+        if(ind == -1) 
+        {
+            return;
+        }
+
+        else{
+
+        
+
         for(int i = ind + 1; i < n; i++)
         {
             if(nums[i] != 0)
@@ -22,6 +32,8 @@ public:
                 swap(nums[i], nums[ind]);
                 ind++;
             }
+        }
+
         }
         
     }
