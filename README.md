@@ -177,6 +177,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0076-minimum-window-substring](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0424-longest-repeating-character-replacement) |
+| [0796-rotate-string](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0796-rotate-string) |
 ## Counting
 |  |
 | ------- |
@@ -193,4 +194,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0048-rotate-image) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
