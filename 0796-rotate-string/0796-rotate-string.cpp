@@ -2,28 +2,19 @@ class Solution {
 public:
     bool rotateString(string s, string goal) {
 
-        // substrig concept
-
-
-        // substring(starting , len)
-
 
         if(s.length() != goal.length()) return false;
 
+        string x = s + s;
 
-        for(int i = 0; i < s.size(); i++)
+        if (x.find(goal) != string :: npos)
         {
 
-
-            string val = s.substr(i) + s.substr(0, i); 
-
-            if(val == goal) return true;
+            return true;
         }
 
 
         return false;
-
-
         
     }
 };
