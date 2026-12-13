@@ -2,17 +2,16 @@ class Solution {
 public:
     bool rotateString(string s, string goal) {
 
-        int n = s.size();
-
-        for(int i = 0; i < s.size(); i++)
+        if(s.length() != goal.length())
         {
+            return false;
+        }
 
-            string x = s.substr(i) + s.substr(0, i);
+        string a = s + s;
 
-            if(x == goal)
-            {
-                return true;
-            }
+        if(a.find(goal) != string :: npos)
+        {
+            return true;
         }
 
 
