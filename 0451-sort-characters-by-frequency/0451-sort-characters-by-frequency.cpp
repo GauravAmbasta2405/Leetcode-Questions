@@ -1,37 +1,69 @@
 class Solution {
+
+    private:
+
+    struct comparator{
+
+        bool operator() (pair<int, char> a, pair<int, char> b)
+        {
+
+            if(a.first < b.first) return true;
+
+            if(a.first > b.first) return false;
+
+
+            return (a.second > b.second);
+        }
+
+
+
+
+    };
 public:
-    string frequencySort(string s) 
-    {
-        // declare map for storing the frequency of each char in string
-        map<char,int> mp;
-        for(auto it : s)
+    string frequencySort(string s) {
+
+        unordered_map<char, int> mpp;
+
+
+        for(char ch : s)
         {
-            mp[it]++;
+            mpp[ch]++;
         }
-        
-        // declare a max heap for sorting the map values based on frequency
-        priority_queue<pair<int,char>> pq;
-        for(auto it : mp)
+
+
+        // declare a priority queue
+
+        priority_queue< pair<int, char> , vector<pair<int, char>>, comparator> pq;
+
+        for(auto it : mpp)
         {
-            pq.push({it.second,it.first});
+            pq.push({it.second, it.first});
         }
-        
-        
-        // start storing the chars in ans frequency wise
+
+
         string ans = "";
+
         while(!pq.empty())
         {
-            int freq = pq.top().first;                // frequency count
-            char ch = pq.top().second;             // current char
-            pq.pop();                              // pop out the element
             
-            // store the curr char (freq * 1 times)
-            for(int i=0;i<freq;i++)
+            int freq = pq.top().first;
+            char ch = pq.top().second;
+
+            for(int i = 0; i < freq; i++)
             {
-                ans += ch;
+
+                ans.push_back(ch);
+
             }
+
+            
+
+            pq.pop();
+
         }
-        
+
+
         return ans;
+        
     }
 };
