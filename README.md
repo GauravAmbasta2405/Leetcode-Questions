@@ -117,6 +117,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0169-majority-element](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0268-missing-number) |
+| [0451-sort-characters-by-frequency](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0977-squares-of-a-sorted-array](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
@@ -129,6 +130,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0424-longest-repeating-character-replacement) |
+| [0451-sort-characters-by-frequency](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0904-fruit-into-baskets](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0904-fruit-into-baskets) |
 ## Linked List
 |  |
@@ -191,12 +193,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0205-isomorphic-strings](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0424-longest-repeating-character-replacement) |
+| [0451-sort-characters-by-frequency](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/1903-largest-odd-number-in-string) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0169-majority-element) |
+| [0451-sort-characters-by-frequency](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0451-sort-characters-by-frequency) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -221,4 +225,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0069-sqrtx) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
