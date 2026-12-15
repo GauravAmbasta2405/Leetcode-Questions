@@ -40,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0062-unique-paths) |
 | [0118-pascals-triangle](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0118-pascals-triangle) |
@@ -192,6 +193,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0014-longest-common-prefix) |
+| [0022-generate-parentheses](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0076-minimum-window-substring) |
 | [0205-isomorphic-strings](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0242-valid-anagram) |
@@ -236,4 +238,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0451-sort-characters-by-frequency) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/GauravAmbasta2405/Leetcode-Questions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
